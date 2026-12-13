@@ -1,0 +1,9 @@
+id,name,family,series,status,price_inr,specs,aliases,customer_part_maps,datasheet_ref,reorder_interval_days,lifecycle_next,stage
+SKU-JET-ORIN-NX16,Jetson Orin NX 16GB Dev Kit,Compute,Orin NX,Active,78500,100 TOPS AI · 16GB LPDDR5 · 4x CSI-2,Orin NX 16G|JET-ORIN-NX,14,DS-JET-ORIN-NX16,120,SKU-CAR-ORIN-PRO|SKU-ENC-IP65-AL,devkit
+SKU-JET-AGX-64,Jetson AGX Orin 64GB Dev Kit,Compute,AGX Orin,Active,195000,275 TOPS · 64GB · Dual 10GbE,AGX Orin 64|JET-AGX-64,9,DS-JET-AGX-64,150,SKU-CAR-AGX-IND|SKU-SEN-LIDAR-3D,devkit
+SKU-CAR-ORIN-PRO,ThinkCarrier Orin NX Industrial Carrier,Carriers,Orin Carrier,Active,24500,2x CAN-FD · Dual GbE · -40C to 85C,Orin Carrier Pro|CAR-ORIN,11,DS-CAR-ORIN-PRO,90,SKU-ENC-IP65-AL|SKU-SEN-LIDAR-3D,carrier
+SKU-CAR-AGX-IND,ThinkCarrier AGX Rugged Baseboard,Carriers,AGX Carrier,Active,42000,4x GMSL2 · Isolated CAN · 24V Input,AGX Baseboard|CAR-AGX,6,DS-CAR-AGX-IND,90,SKU-SEN-CAM-GMSL|SKU-ENC-IP65-AL,carrier
+SKU-SEN-LIDAR-3D,RoboScan 3D 32-Beam Solid-State LiDAR,Sensors,RoboScan,Active,112000,120m range · IP67 · ROS2 Humble driver,3D LiDAR 32|SEN-LIDAR-3D,8,DS-SEN-LIDAR-3D,180,SKU-ENC-IP65-AL,sensors
+SKU-SEN-CAM-GMSL,StereoDepth GMSL2 Global Shutter Camera,Sensors,StereoDepth,Active,31000,120fps · Sync trigger · IP65,GMSL2 Stereo Cam|CAM-GMSL,12,DS-SEN-CAM-GMSL,120,SKU-ENC-IP65-AL,sensors
+SKU-ENC-IP65-AL,ThermalShield IP65 CNC Aluminium Enclosure,Enclosures,ThermalShield,Active,14500,Passive finned heatsink · M12 bulkhead,IP65 Enclosure|ENC-IP65,7,DS-ENC-IP65-AL,90,SKU-JET-ORIN-PROD,enclosure
+SKU-JET-ORIN-PROD,Jetson Orin NX Production Module (10-Pack),Compute,Orin Production,Active,540000,Production SOM · 5-yr lifecycle,Orin NX SOM 10pk,4,DS-JET-ORIN-PROD,60,,production

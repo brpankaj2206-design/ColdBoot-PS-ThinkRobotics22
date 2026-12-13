@@ -1,0 +1,7 @@
+rule_code,source_sku_id,target_sku_id,relation,note,source_note,validated_by,validated_at
+RULE-J401,SKU-JET-ORIN-NX16,SKU-CAR-ORIN-PRO,compatible,Direct 260-pin SO-DIMM pin-out match; supports full 25W TDP.,HW-SPEC-2026-04,Ananya Iyer,2026-09-14
+RULE-C204,SKU-CAR-ORIN-PRO,SKU-ENC-IP65-AL,compatible,Mounting boss alignment + thermal pad kit included.,MECH-CAD-112,Ananya Iyer,2026-10-02
+RULE-L301,SKU-CAR-ORIN-PRO,SKU-SEN-LIDAR-3D,compatible,GbE + PTP IEEE-1588 sync verified on JetPack 6.1.,ROS2-BENCH-09,Ananya Iyer,2026-10-18
+RULE-A501,SKU-JET-AGX-64,SKU-CAR-AGX-IND,compatible,699-pin Molex connector verified for 60W industrial envelope.,HW-SPEC-2026-11,Ananya Iyer,2026-10-25
+RULE-G602,SKU-CAR-AGX-IND,SKU-SEN-CAM-GMSL,requires-adapter,Requires FAKRA-to-M12 harness for IP65 drone bay.,CAB-NOTE-07,Ananya Iyer,2026-11-01
+RULE-P701,SKU-CAR-ORIN-PRO,SKU-JET-ORIN-PROD,compatible,Drop-in production SOM migration from Dev Kit.,PROD-MIG-03,Ananya Iyer,2026-11-12

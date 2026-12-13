@@ -1,0 +1,6 @@
+{
+  "name": "ThinkGraph — Customer Knowledge Graph",
+  "description": "Bi-temporal customer intelligence, reversible identity resolution, proof-first account briefs, translucent territory queries, and hardware progression signals for Think Robotics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

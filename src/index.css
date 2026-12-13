@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #FAF7F2;
+  --color-sidebar: #F4EFE7;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F8F4ED;
+  --color-border-hairline: #E4DCD0;
+  --color-border-strong: #D4C8B8;
+  --color-ink: #1F1D1A;
+  --color-ink-secondary: #5A544C;
+  --color-ink-muted: #847C71;
+  --color-accent: #BF4D1F;
+  --color-accent-hover: #A23F17;
+  --color-accent-soft: #F7E8DF;
+  --color-accent-border: #E5B9A3;
+  --color-accent-text: #8C3411;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.graph-dot-grid {
+  background-color: #FCF9F4;
+  background-image: radial-gradient(#D8CFC2 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

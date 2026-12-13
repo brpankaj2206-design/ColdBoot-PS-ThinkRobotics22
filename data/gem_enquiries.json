@@ -1,0 +1,28 @@
+[
+  {
+    "external_id": "GEM-5001",
+    "name": "Orbit Works Autonomous Lab",
+    "gstin": "",
+    "email": "tenders@orbit-autolab.in",
+    "phone": "",
+    "city": "Chennai",
+    "state": "TN",
+    "pincode": "600113",
+    "ingested_at": "2026-12-08",
+    "valid_from": "2026-12-08",
+    "excerpt": "GeM (SIMULATED) tender enquiry by Orbit Works Autonomous Lab in Chennai (pincode 600113)."
+  },
+  {
+    "external_id": "GEM-5002",
+    "name": "IISc Autonomous Systems Lab 4",
+    "gstin": "29AAATI0012K1Z1",
+    "email": "prof.rao@iisc.ac.in",
+    "phone": "",
+    "city": "Bengaluru",
+    "state": "KA",
+    "pincode": "560012",
+    "ingested_at": "2026-12-05",
+    "valid_from": "2026-12-05",
+    "excerpt": "GeM (SIMULATED) bid GEM/2026/B/44190 for edge AI compute."
+  }
+]
